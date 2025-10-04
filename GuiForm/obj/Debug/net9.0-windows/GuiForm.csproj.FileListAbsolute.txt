@@ -1,0 +1,14 @@
+H:\C# Ampinado\GuiForm\obj\Debug\net9.0-windows\GuiForm.GeneratedMSBuildEditorConfig.editorconfig
+H:\C# Ampinado\GuiForm\obj\Debug\net9.0-windows\GuiForm.AssemblyInfoInputs.cache
+H:\C# Ampinado\GuiForm\obj\Debug\net9.0-windows\GuiForm.AssemblyInfo.cs
+H:\C# Ampinado\GuiForm\obj\Debug\net9.0-windows\GuiForm.csproj.CoreCompileInputs.cache
+H:\C# Ampinado\GuiForm\bin\Debug\net9.0-windows\GuiForm.exe
+H:\C# Ampinado\GuiForm\bin\Debug\net9.0-windows\GuiForm.deps.json
+H:\C# Ampinado\GuiForm\bin\Debug\net9.0-windows\GuiForm.runtimeconfig.json
+H:\C# Ampinado\GuiForm\bin\Debug\net9.0-windows\GuiForm.dll
+H:\C# Ampinado\GuiForm\bin\Debug\net9.0-windows\GuiForm.pdb
+H:\C# Ampinado\GuiForm\obj\Debug\net9.0-windows\GuiForm.dll
+H:\C# Ampinado\GuiForm\obj\Debug\net9.0-windows\refint\GuiForm.dll
+H:\C# Ampinado\GuiForm\obj\Debug\net9.0-windows\GuiForm.pdb
+H:\C# Ampinado\GuiForm\obj\Debug\net9.0-windows\GuiForm.genruntimeconfig.cache
+H:\C# Ampinado\GuiForm\obj\Debug\net9.0-windows\ref\GuiForm.dll
